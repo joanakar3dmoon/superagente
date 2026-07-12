@@ -1,0 +1,6 @@
+{
+  "name": "NexusAI",
+  "description": "Plataforma de Superagentes de IA generadores de ingresos pasivos, creadores de micro-aplicaciones interactivas en tiempo real y reinversión inteligente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
